@@ -20,4 +20,4 @@ Run in PowerShell on a Windows workstation with access to the domain controller:
 
 The script does not modify system settings, join computers to a domain, or change security policies.
 
-**Status:** Script included as supporting source code; execution results have not been documented. Independently captured evidence for domain connectivity, domain membership, and Group Policy enforcement is available in the [screenshots directory](../screenshots/README.md).
+Domain connectivity, domain membership and Group Policy enforcement were verified separately from this utility. Results are available in the [screenshots directory](../screenshots/README.md).
