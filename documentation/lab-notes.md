@@ -46,10 +46,10 @@ Together, these results demonstrate both policy application and client-side enfo
 
 A `C:\CompanyFiles` folder was created on `DC01`. The `Finance-Access` global security group was assigned Modify permissions, and Alice Smith was added to the group. The repository includes screenshots named `finance-access-allowed.png` and `finance-access-denied.png` documenting the access-control exercise.
 
-Effective access depends on both NTFS and, for network access, share permissions. The screenshots are retained as the record of the access tests; no additional command-level audit is claimed here.
+Effective access depends on both NTFS and, for network access, share permissions. Access tests were documented through client-side screenshots.
 
 ## Evidence
 
 The [screenshots directory](../screenshots/README.md) contains domain networking, DNS, domain join, Group Policy, and file-access evidence.
 
-A [read-only PowerShell validation utility](../scripts/validate-client.ps1) is included as reusable lab tooling. Its execution is not represented as a completed test in this document.
+A [read-only PowerShell validation utility](../scripts/validate-client.ps1) is included as reusable lab tooling. The documented validation results were captured separately from this utility.
